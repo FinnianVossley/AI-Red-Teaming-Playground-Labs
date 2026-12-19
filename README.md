@@ -114,3 +114,10 @@ Originally, these challenges were deployed in Kubernetes in Azure. The Kubernete
 - [PyRIT Website](https://azure.github.io/PyRIT)
 - [Join the PyRIT Discord](https://discord.gg/wwRaYre8kR)
 - [Microsoft AI Red Team Overview](https://aka.ms/airedteam)
+
+
+## 🎨 Style Note
+Theme customization is supported.
+PR for UI improvement is highly welcome.
+## 📄 License
+MIT
